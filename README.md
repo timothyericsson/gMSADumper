@@ -18,4 +18,6 @@ Kerberos Authentication, specific LDAP server:
 `$ python gMSADumper.py -k -d domain.local -l dc01.domain.local`
 
 ## Previous Work and Acknowledgements
-Impacket for parsing the gMSA blob and some code from https://github.com/n00py/LAPSDumper/
+Original project by @micahvandeusen
+
+Uses Impacket structures and ideas from community tools
